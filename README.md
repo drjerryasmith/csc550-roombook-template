@@ -20,7 +20,7 @@ Your copy of the course project: a small system for reserving library study room
 The Getting Set Up page on Canvas walks through installing Git, Python and Docker. Then:
 
 1. **Make your own private copy.** On this page, click **Use this template › Create a new repository**. Owner: you. Name: `roombook`. Choose **Private**.
-2. **Give the instructor access.** In your new repository: **Settings › Collaborators › Add people** › `jsmith0475`.
+2. **Give the instructor access.** In your new repository: **Settings › Collaborators › Add people** › `drjerryasmith`.
 3. Clone your copy and run the tests:
 
 ```bash
